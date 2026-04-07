@@ -1,23 +1,26 @@
   Installed
+    ◍ angular-language-server angularls
     ◍ clangd
     ◍ codelldb
     ◍ csharpier
-    ◍ eslint-lsp
+    ◍ eslint-lsp eslint
     ◍ fantomas
+    ◍ flake8
     ◍ fsautocomplete
     ◍ java-debug-adapter
     ◍ java-test
     ◍ jdtls
     ◍ js-debug-adapter
-    ◍ json-lsp
-    ◍ lua-language-server
+    ◍ json-lsp jsonls
+    ◍ lua-language-server lua_ls
     ◍ netcoredbg
     ◍ omnisharp
     ◍ prettier
     ◍ pyright
     ◍ ruff
+    ◍ shellcheck
     ◍ shfmt
     ◍ stylua
-    ◍ tailwindcss-language-server
+    ◍ tailwindcss-language-server tailwindcss
     ◍ tree-sitter-cli
     ◍ vtsls
