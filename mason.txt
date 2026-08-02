@@ -1,26 +1,17 @@
   Installed
-    ◍ angular-language-server angularls
-    ◍ clangd
-    ◍ codelldb
-    ◍ csharpier
-    ◍ eslint-lsp eslint
-    ◍ fantomas
-    ◍ flake8
-    ◍ fsautocomplete
-    ◍ java-debug-adapter
-    ◍ java-test
-    ◍ jdtls
-    ◍ js-debug-adapter
+    ◍ debugpy
+    ◍ docker-compose-language-service docker_compose_language_service
+    ◍ dockerfile-language-server dockerls
+    ◍ eslint_d
     ◍ json-lsp jsonls
     ◍ lua-language-server lua_ls
-    ◍ netcoredbg
-    ◍ omnisharp
-    ◍ prettier
+    ◍ pgformatter
+    ◍ postgres-language-server postgres_lsp
     ◍ pyright
     ◍ ruff
-    ◍ shellcheck
     ◍ shfmt
     ◍ stylua
     ◍ tailwindcss-language-server tailwindcss
     ◍ tree-sitter-cli
     ◍ vtsls
+    ◍ yaml-language-server yamlls
